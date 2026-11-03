@@ -1,57 +1,67 @@
+<!-- Profile README for github.com/LE0ST -->
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Leonardo Yactayo — Electronics Engineering, Python and AI" width="100%" />
 
-# Hi, I'm Leonardo 👋
+  <a href="https://github.com/LE0ST"><img src="https://img.shields.io/badge/GitHub-LE0ST-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/leonardoyactayo/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://tasklane-app.onrender.com"><img src="https://img.shields.io/badge/Live_Project-TaskLane-0891b2?style=for-the-badge&logo=render&logoColor=white" alt="TaskLane Live Demo" /></a>
+</div>
 
-### Electronics Engineering Student | Python & AI Developer
+## About me
 
-I'm an Electronics Engineering student at the Universidad Nacional Mayor de San Marcos (UNMSM), Peru.
+I'm an **Electronics Engineering student at Universidad Nacional Mayor de San Marcos (UNMSM)** in Lima, Peru. I build hands-on projects at the intersection of **embedded systems, computer vision, AI, and full-stack software**.
 
-I enjoy building projects that connect hardware, software, and artificial intelligence.
+- 🔬 **Hardware + software:** microcontrollers, sensors, analog/RF electronics, and computer vision.
+- 🧠 **Software + AI:** Python, backend APIs, databases, automation, and experimental multi-agent systems.
+- 🚀 **Looking for:** pre-professional internships, technical collaborations, and research opportunities.
 
-My interests include embedded systems, computer vision, automation, microelectronics, and AI-powered software development.
+## Tech stack
 
-## 🛠️ Technologies
+**Programming and AI**
 
-**Programming:** Python, SQL, Java
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=postgresql&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0D9488?style=flat-square) 
 
-**AI & Computer Vision:** OpenCV, MediaPipe
+**Backend, frontend, and infrastructure**
 
-**Backend & Databases:** FastAPI, PostgreSQL, SQLite
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-0B7494?style=flat-square&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**Hardware & Electronics:** Arduino, ESP32, SPICE, PCB Design
+**Electronics and embedded systems**
 
-**Development Tools:** Git, GitHub, Docker, Linux
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![SPICE](https://img.shields.io/badge/SPICE-Simulation-64748b?style=flat-square) ![PCB Design](https://img.shields.io/badge/PCB-Design-1E40AF?style=flat-square)
 
-## 🚀 Featured Projects
+## Featured projects
 
-### Smart Vision Sorting System
-Computer vision and embedded control for an automated sorting system using Python, MediaPipe, OpenCV, and Arduino.
+| Project | What I built |
+| --- | --- |
+| **[Smart Vision Sorting System](https://github.com/LE0ST/smart-vision-sorting-system)** | Cyber-physical sorting prototype integrating Python, OpenCV, MediaPipe, gesture-based HMI and an Arduino-controlled dual-servo mechanism. |
+| **[TaskLane](https://github.com/LE0ST/tasklane)** · [Live demo](https://tasklane-app.onrender.com) | Deployed full-stack Kanban application with FastAPI, React, PostgreSQL, Docker, CI/CD and observability tooling. *Public shared demo; no private user accounts.* |
+| **[Autonomous Multi-Agent Software Factory](https://github.com/LE0ST/autonomous-multi-agent-software-factory)** | Experimental Python system exploring multi-agent orchestration, finite-state workflows and deterministic verification. *Research prototype, not production-hardened.* |
+| **[Low-Power FM Transmitter](https://github.com/LE0ST/low-power-fm-transmitter)** | Designed, simulated, fabricated and tested an analog FM transmitter, integrating RF circuit simulation, antenna modeling and PCB prototyping. |
 
-[Explore project](https://github.com/LE0ST/smart-vision-sorting-system)
+<div align="center">
+  <a href="https://github.com/LE0ST/smart-vision-sorting-system">
+    <img src="https://raw.githubusercontent.com/LE0ST/smart-vision-sorting-system/main/docs/images/sorting-demo.jpg" alt="Smart Vision Sorting System physical prototype" width="46%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/LE0ST/low-power-fm-transmitter">
+    <img src="https://raw.githubusercontent.com/LE0ST/low-power-fm-transmitter/main/docs/images/physical-prototype.jpg" alt="Low-Power FM Transmitter assembled PCB" width="46%" />
+  </a>
+</div>
 
-### TaskLane
-A full-stack task management application built with FastAPI, React, PostgreSQL, and Docker.
+## Currently exploring
 
-[Explore project](https://github.com/LE0ST/tasklane)
+`Machine learning` · `Cloud and software engineering` · `Embedded systems` · `Microelectronics` · `Computer vision`
 
-### Autonomous Multi-Agent Software Factory
-An experimental multi-agent software development system with deterministic verification gates and finite state machine orchestration.
+## GitHub activity
 
-[Explore project](https://github.com/LE0ST/autonomous-multi-agent-software-factory)
+<div align="center">
+  <a href="https://github.com/LE0ST">
+    <img src="https://github-readme-stats.vercel.app/api?username=LE0ST&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Leonardo's GitHub statistics" height="165" />
+  </a>
+</div>
 
-### Low-Power FM Transmitter
-Design, simulation, and physical implementation of a low-power analog FM transmitter.
+## Let's connect
 
-[Explore project](https://github.com/LE0ST/low-power-fm-transmitter)
+Interested in **electronics, embedded systems, automation, AI, or software engineering**? I'm open to internship opportunities and project collaborations.
 
-## 🌱 Currently Learning
-
-- Artificial Intelligence & Machine Learning
-- Data Science with Python
-- Embedded Systems & Microelectronics
-- Software Engineering & Cloud Technologies
-
-## 🤝 Let's Connect
-
-I'm open to internship opportunities, technical collaborations, and research projects involving electronics and software.
-
-📍 Lima, Peru
+📍 Lima, Peru · [LinkedIn](https://www.linkedin.com/in/leonardoyactayo/) · [GitHub](https://github.com/LE0ST)
