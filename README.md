@@ -53,8 +53,8 @@ Only about **8%** of examples in this dataset were positive. I compared four cla
 </p>
 
 <details>
-<summary>GitHub activity</summary>
+<summary>GitHub activity · Last 12 months</summary>
 
-<img src="https://www.gitskins.com/api/section/stats?username=LE0ST&amp;theme=github-dark&amp;style=aura" width="100%" alt="GitHub activity for LE0ST" />
+<img src="https://www.gitskins.com/api/section/heatmap?username=LE0ST&amp;theme=github-dark&amp;style=aura" width="100%" alt="Annual GitHub contribution calendar for LE0ST" />
 
 </details>
